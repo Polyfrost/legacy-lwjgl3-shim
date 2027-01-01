@@ -32,8 +32,9 @@ jobs:
         run: ./gradlew --no-daemon clean build
 
       - name: Upload JAR
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: legacy-lwjgl3-shim-${{ github.ref_name }}
           path: build/libs/*.jar
+          archive: false
           if-no-files-found: error
