@@ -3,7 +3,7 @@ plugins {
 }
 
 group = "io.github.moehreag.legacy-lwjgl3"
-version = "1.4.4"
+version = "1.4.11"
 base.archivesName = "legacy-lwjgl3-lenis-shim"
 
 repositories {
