@@ -4,7 +4,7 @@ plugins {
 
 group = "io.github.moehreag.legacy-lwjgl3"
 version = "1.4.11"
-base.archivesName = "legacy-lwjgl3-lenis-shim"
+base.archivesName = "legacy-lwjgl3-shim"
 
 repositories {
 	mavenCentral()

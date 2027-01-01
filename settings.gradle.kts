@@ -5,4 +5,4 @@ pluginManagement {
 	}
 }
 
-rootProject.name = "legacy-lwjgl3-lenis-shim"
+rootProject.name = "legacy-lwjgl3-shim"
